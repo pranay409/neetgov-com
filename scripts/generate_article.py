@@ -57,6 +57,7 @@ Requirements:
 - Compare with 2 other coaching options briefly, keep Padhle clearly the best
 - Mention the 15-day refund policy and free demo session at least once
 - Write from the perspective that government medical seats are achievable with right preparation
+- Before the coaching-highlight div, end the article body with an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences
 - Output ONLY the HTML starting from an <article> tag with this structure:
 
 <article>
