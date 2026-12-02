@@ -77,6 +77,8 @@ message = article_guard.create(client,
 )
 
 article_html = message.content[0].text.strip()
+# Remove markdown code fences (```html ... ```) the model sometimes wraps around its answer  # _strip_fences
+article_html = re.sub(r"(?m)^[ \t]*```[a-zA-Z]*[ \t]*$\n?", "", article_html).strip()
 
 # Build full page
 slug = re.sub(r"[^a-z0-9]+", "-", topic.lower()).strip("-")[:60].strip("-")
