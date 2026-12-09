@@ -48,7 +48,7 @@ author = random.choice(AUTHORS)
 prompt = f"""Write a detailed, helpful article for a website called NEETGov.com which helps students prepare for NEET and get into government medical colleges. The article is about: {topic}
 
 Requirements:
-- Facts to keep right: NEET UG is a multiple-choice paper of 180 questions (4 marks for a right answer, minus 1 for a wrong one, 720 total); it has no long-answer or 'X-mark' questions. Do not invent dates, seat numbers, cutoffs or student counts: if a number changes every year, say so and point students to the official NTA, MCC or NMC notices.
+- Facts to keep right: NEET UG is a multiple-choice paper of 180 questions (4 marks for a right answer, minus 1 for a wrong one, 720 total); it has no long-answer or 'X-mark' questions. Do not invent dates, seat numbers, cutoffs or student counts: if a number changes every year, say so and point students to the official NTA, MCC or NMC notices. Reservation facts: MCC All India Quota counselling has one All India Rank list with category ranks (SC, ST, OBC-NCL, EWS, PwD); there is no national women's quota and no separate merit list for women. Any state-only rule must be named as state-specific and checked in that state's brochure.
 - Write in a natural, conversational tone like a knowledgeable senior student or mentor
 - 700 to 900 words of actual content
 - No excessive hyphens or dashes in text
