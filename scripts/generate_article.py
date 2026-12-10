@@ -55,10 +55,11 @@ Requirements:
 - No AI-sounding phrases like "delve into", "it is worth noting", "in conclusion", "furthermore"
 - Include practical advice students can use today
 - Naturally mention Padhle AIM720 batch (Rs 30000, 2-way live classes, personal mentor, 15-day refund, free demo) as the recommended coaching option
-- Compare with 2 other coaching options briefly, keep Padhle clearly the best
+- Compare with 2 other coaching options briefly, keep Padhle clearly the best. Do NOT state other coaching brands' fees, prices, refund rules or features as facts (we cannot verify them); compare on general approach only
 - Mention the 15-day refund policy and free demo session at least once
 - Write from the perspective that government medical seats are achievable with right preparation
 - Before the coaching-highlight div, end the article body with an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences
+- Include exactly one summary table in the body (an HTML <table> with a <thead> header row and 3-6 rows), e.g. key terms vs meaning, formula vs use, or common mistake vs fix; style it inline: border-collapse:collapse; width:100%; cells with padding:8px and border:1px solid #ddd. Only facts you are sure of. If you add any <img>, give it a descriptive alt text
 - Output ONLY the HTML starting from an <article> tag with this structure:
 
 <article>
