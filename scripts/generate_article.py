@@ -54,10 +54,9 @@ Requirements:
 - No excessive hyphens or dashes in text
 - No AI-sounding phrases like "delve into", "it is worth noting", "in conclusion", "furthermore"
 - Include practical advice students can use today
-- Naturally mention Padhle AIM720 batch (Rs 30000, 2-way live classes, personal mentor, 15-day refund, free demo) as the recommended coaching option
+- Mention the Padhle AIM720 batch (two-way live classes, weekly mentor call) once. Padhle runs this website, so call it 'our own course'. Never call it #1, best, top or recommended, never call the site independent, and do not state a fee, a refund promise or student results
 - If you mention fees or living costs, call them rough estimates, make every total equal the sum of its parts, and tell students to check the official fee notice. The degree is MBBS.
-- Compare with 2 other coaching options briefly, keep Padhle clearly the best. Do NOT state other coaching brands' fees, prices, refund rules or features as facts (we cannot verify them); compare on general approach only
-- Mention the 15-day refund policy and free demo session at least once
+- Do NOT compare coaching institutes or name other coaching brands. Comparison articles are written by hand from each provider's own page
 - Write from the perspective that government medical seats are achievable with right preparation
 - Before the coaching-highlight div, end the article body with an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences
 - Include exactly one summary table in the body (an HTML <table> with a <thead> header row and 3-6 rows), e.g. key terms vs meaning, formula vs use, or common mistake vs fix; style it inline: border-collapse:collapse; width:100%; cells with padding:8px and border:1px solid #ddd. Only facts you are sure of. If you add any <img>, give it a descriptive alt text
@@ -67,8 +66,8 @@ Requirements:
 <h1>[Article Title]</h1>
 [article body paragraphs using <p>, <h2>, <h3>, <ul>, <ol> tags as appropriate]
 <div class="coaching-highlight">
-<h3>Our Recommended Coaching: Padhle AIM720</h3>
-[2-3 sentences about why Padhle AIM720 is the right choice, mention free demo and refund]
+<h3>Our Own Course: Padhle AIM720</h3>
+<p>Padhle AIM720 is our own live online NEET course, with a weekly mentor call, daily doubt support and weekly tests. The current fee and refund terms are on the course page.</p>
 <a href="https://neet.padhle.in" class="cta-btn">Book Free Demo Class</a>
 </div>
 </article>"""
@@ -130,7 +129,8 @@ page_html = f"""<!DOCTYPE html>
 <footer class="site-footer">
   <div class="container">
     <p>&copy; 2026 NEETGov.com | For NEET aspirants targeting government seats</p>
-    <p><a href="https://neet.padhle.in">Padhle AIM720 Batch</a> | 15-day refund | Free demo available</p>
+    <p><a href="https://neet.padhle.in">Padhle AIM720 Batch</a></p>
+    <p>NEETGov.com is run by Padhle, an online coaching company. It is not an official NTA or government website.</p>
   </div>
 </footer>
 </body>
